@@ -1,0 +1,164 @@
+.formSection{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /*margin-bottom: 60px;*/
+    background-color: white;
+  }
+  /*.form-section img{
+    width: 50%;
+    border-radius: 10px;
+    height: auto;
+    margin-left: -10px;
+    margin-right: 20px;
+    margin-top: 5rem;
+  }*/
+  .formWrapper{
+    width: 100%;
+    margin-bottom: 10px;
+    align-items: center;
+    margin-top: 100px;
+    flex: 1 1 400px;
+    max-width: 1000px;
+    width:800px;
+  }
+  .formWrapper h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: black;
+    font-family: Cambria;
+    text-align: center;
+}
+
+  .formWrapper input,
+  .formWrapper select {
+    
+    width: 70%;
+    padding:15px;
+    margin: 8px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    
+  }
+  .bookingForm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btnBook {
+    padding: 0.5rem 1rem;
+    background: #fa7854;
+    color:white;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 2rem auto 0;
+    display: block;
+  }
+  .formImg {
+    max-width: 50rem;
+    width: 40rem;
+    text-align: center;
+    margin-top: 5rem;
+    max-height: 400rem;
+  }
+ .formImage img{
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ }
+.error{
+  color: red;
+  font-size: small;
+  text-decoration:underline;
+}
+
+
+@media (max-width: 1024px)
+{
+
+.formWrapper{
+    max-width: 900px;
+    width:700px;
+  }
+  .formWrapper h2{
+    font-size: 18px;
+    margin-top: -5rem;
+}
+
+  .formWrapper input,
+  .formWrapper select {
+    
+    width: 60%;
+    margin-left: 1%;    
+  }
+  .formImg {
+    max-width: 60rem;
+    width: 25rem;
+    text-align: center;
+    margin-top: 2rem;
+    max-height: 900rem;
+    margin-left: -120px;
+  }
+}
+@media (max-width:1000px)
+{
+  .formWrapper{
+    max-width: 850px;
+    width:600px;
+  }
+  .formWrapper h2{
+    font-size: 17px;
+    margin-top: -5rem;
+}
+
+  .formWrapper input,
+  .formWrapper select {
+    
+    width: 50%;
+    margin-left: 1%;    
+  }
+  .formImg {
+    max-width: 55rem;
+    width: 20rem;
+    text-align: center;
+    margin-top: 2rem;
+    max-height: 900rem;
+    margin-left: -120px;
+  }
+}
+@media (max-width: 768px)
+{
+.formSection{
+    display: flex;
+    flex-direction: column-reverse;
+  }
+.formWrapper{
+    max-width: 800px;
+    width:500px;
+  }
+  .formWrapper h2{
+    font-size: 15px;
+    margin-bottom: 20px;
+    margin-top: -5rem;
+}
+
+  .formWrapper input,
+  .formWrapper select {
+    
+    width: 50%;
+    margin-left: 1%;
+    border: 1px solid gray;    
+  }
+  .formImg {
+    max-width: 60rem;
+    width: 18rem;
+    max-height: 500rem;
+    margin-left: 1%;
+  }
+.formImage img{
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ }
+}

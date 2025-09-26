@@ -1,0 +1,42 @@
+.toursSection{
+    justify-content: center;
+    padding: 12rem 5rem 4rem;
+    max-width: 6000px;
+  }
+  .toursSection h2{
+    font-size: 2rem;
+    margin-left: 2.5rem;
+    margin-top: -5rem;
+
+  }
+  .tourCards {
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  .notFound{
+    width: 50rem;
+    margin: auto 500px;
+    align-items: center;
+    justify-content: center;
+  }
+  .notFound img{
+    width: 15rem;
+  }
+  .notFound p{
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 2rem;
+  }
+
+  @media (max-width:768px)
+  {
+    .tourCards {
+    display: grid;
+    grid-template-columns:  repeat(2, 1fr);
+    margin: auto;
+  }
+  }

@@ -1,0 +1,49 @@
+.included{
+    justify-content: center;
+    padding: 12rem 5rem 4rem;
+   max-width: 6000px;
+   align-items: center;
+   overflow: hidden;
+}  
+.included h2{
+    font-size: 4rem;
+    font-family: Gill Sans;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.table{
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    border-spacing: 20px 10px;
+    margin: 0 auto;
+    width: auto;
+}
+td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 30px;
+    text-align: start;
+}
+@media (max-width:768px)
+{
+    .included
+    {
+          width:850px;
+        
+    }
+    .included h2{
+        font-size: 2rem;
+    }
+    .table{
+    width: 70%;
+    max-width: 500px;
+    margin: auto;
+    width: auto;
+    height:auto;
+}
+    td{
+        padding: 3px;
+        font-size: 1rem;
+    }
+}

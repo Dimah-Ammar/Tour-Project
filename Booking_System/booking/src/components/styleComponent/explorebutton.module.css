@@ -1,0 +1,27 @@
+.btnExplore {
+  background: #fa7854;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-left: 32px;
+}
+.btnExplore:hover {
+  background: #d96b4a;
+}
+
+@media (max-width:768px)
+{
+  .btnExplore
+  {
+    padding:5px;
+    width: 180px;
+    margin-left: 200px;
+    font-size: 0.5rem;
+    width: 5rem;
+  }
+}

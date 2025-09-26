@@ -1,0 +1,10 @@
+.app {
+  max-width: 1512px;    
+  max-height: 982px;
+  margin: 0 auto;        
+  padding: 0 1rem;   
+  justify-content: center;
+  align-items: center;    
+  align-content: center;
+  justify-items: center;
+}
